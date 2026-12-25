@@ -27,7 +27,7 @@ inputs:
   codex_version:
     description: Codex CLI version pin
     required: false
-    default: "0.172.0"
+    default: "0.179.0"
 
 runs:
   using: composite
