@@ -22,7 +22,7 @@
 # only zizmor's report.
 set -euo pipefail
 
-ZIZMOR_IMAGE="ghcr.io/zizmorcore/zizmor:1.33.1@sha256:ecd3ffe6158de1322e05a044ed43749bee12b1dccb7e1a7859bc6ac4b2a1c516"
+ZIZMOR_IMAGE="ghcr.io/zizmorcore/zizmor:1.34.0@sha256:7f345fd799c6c70a228d2e32e36cd5cf679fd622bc4431bc9cd8a8c02cda27c3"
 DOCS="https://giskard-ai.github.io/giskard-actions/ci-workflows.html#zizmor-failed-on-my-pr"
 
 src=$(cd "${1:?usage: scan.sh SRC [BASE]}" && pwd) || exit 2
